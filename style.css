@@ -1,0 +1,13 @@
+*{box-sizing:border-box}
+body{margin:0;background:#e6f0ee;color:#12332f;font:16px/1.5 Verdana,sans-serif}
+main{max-width:480px;margin:24px auto;padding:24px;background:#fff;border-top:10px solid #0f766e;border-radius:6px}
+h1{margin:0;font-family:Georgia,serif}
+label,legend{display:block;margin-top:14px;font-weight:bold}
+input,select,textarea{width:100%;padding:10px;font:inherit;border:1px solid #8aa8a3;border-radius:4px}
+fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+fieldset label{border:1px solid #8aa8a3;border-radius:20px;padding:6px 12px;font-weight:normal;margin:0}
+fieldset input{width:auto}
+:focus-visible{outline:3px solid #f2a900}
+#error{color:#b00020;font-weight:bold}
+button{width:100%;padding:12px;font:inherit;font-weight:bold;color:#fff;background:#0f766e;border:0;border-radius:4px;cursor:pointer}
+button:hover{background:#0b5751}

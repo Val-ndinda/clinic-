@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a clinic visit</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Book a clinic visit</h1>
+<p>Pick a date and time. We see patients Monday to Saturday.</p>
+<form id="booking" action="process.php" method="post" novalidate>
+  <label for="name">Full name</label>
+  <input type="text" id="name" name="name" maxlength="100">
+
+  <label for="phone">Phone number</label>
+  <input type="tel" id="phone" name="phone" placeholder="0712345678">
+
+  <label for="email">Email</label>
+  <input type="email" id="email" name="email" maxlength="100">
+
+  <label for="service">Service</label>
+  <select id="service" name="service">
+    <option value="">Choose a service</option>
+    <option>General consultation</option>
+    <option>Dental</option>
+    <option>Laboratory test</option>
+  </select>
+
+  <label for="date">Date</label>
+  <input type="date" id="date" name="date">
+
+  <fieldset>
+    <legend>Time</legend>
+    <label><input type="radio" name="time" value="09:00"> 9:00 am</label>
+    <label><input type="radio" name="time" value="11:00"> 11:00 am</label>
+    <label><input type="radio" name="time" value="14:00"> 2:00 pm</label>
+  </fieldset>
+
+  <label for="notes">Reason for visit (optional)</label>
+  <textarea id="notes" name="notes" rows="3" maxlength="300"></textarea>
+  <small id="count">0 / 300</small>
+
+  <p id="error" role="alert"></p>
+  <button type="submit">Book appointment</button>
+</form>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
