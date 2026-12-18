@@ -11,3 +11,4 @@ fieldset input{width:auto}
 #error{color:#b00020;font-weight:bold}
 button{width:100%;padding:12px;font:inherit;font-weight:bold;color:#fff;background:#0f766e;border:0;border-radius:4px;cursor:pointer}
 button:hover{background:#0b5751}
+.banner { width: 100%; height: 180px; object-fit: cover; border-radius: 6px; margin-bottom: 16px; }
